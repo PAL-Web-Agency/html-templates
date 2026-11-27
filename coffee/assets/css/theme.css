@@ -485,6 +485,31 @@ body[data-aos-easing="circ-out"] [data-aos] {
   transform: scale(1);
   transition: transform .5s ease, visibility 0s 0s;
 }
+/* Phones (< 768px): the open menu is a full-width panel under the bar, growing from the Menu button,
+   one centred link per row with a comfortable tap target. */
+@media (max-width: 767.98px) {
+  .s-header__menu {
+    left: var(--page-padding);
+    right: var(--page-padding);
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: .25rem;
+    min-width: 0;
+    max-width: none;
+    margin: 1rem 0 0;
+    padding: .5rem;
+    transform-origin: top right;
+    box-shadow: 0 1rem 2rem rgba(61, 38, 22, .12);
+  }
+  .s-header__menu .s-header__link {
+    display: block;
+    padding: .9rem 1rem;
+    font-size: var(--p1-size);
+    text-align: center;
+  }
+}
 .s-header__toggle {
   display: flex;
   align-items: center;

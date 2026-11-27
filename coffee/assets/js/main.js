@@ -81,6 +81,12 @@
     $root.find('.s-header__link').on('click', function () {
       setOpen(false);
     });
+    // A tap outside the open menu (and outside the toggle) closes it.
+    $(document).on('click', function (e) {
+      if ($root.hasClass('is-open') && !$(e.target).closest('.s-header__menu, .s-header__toggle').length) {
+        setOpen(false);
+      }
+    });
     $(document).on('keydown', function (e) {
       if (e.key === 'Escape' && $root.hasClass('is-open')) {
         setOpen(false);
@@ -284,13 +290,19 @@
     var second = $root.find('.s-about-marquee__text--2')[0];
     if (!first || !second) return;
 
+    // Masks get .25em of vertical room (.split-mask) and words hide at ±125%, like the other
+    // reveals; hidden words are also transparent, because the stacked Vietnamese marks of the
+    // display font (Ộ, Ớ) reach above any mask and would otherwise peek out over the page.
+    var OUT = 125;
     function words(el) {
-      return SplitText.create(el, { type: 'words', mask: 'words' }).words;
+      var parts = SplitText.create(el, { type: 'words', mask: 'words' }).words;
+      $(parts).parent().addClass('split-mask');
+      return parts;
     }
 
     var w1 = words(first);
     var w2 = words(second);
-    gsap.set([w1, w2], { yPercent: 100 });
+    gsap.set([w1, w2], { yPercent: OUT, autoAlpha: 0 });
 
     // Two headlines slide up from below the mask, then out above it, scrubbed with the scroll.
     gsap.timeline({
@@ -301,10 +313,10 @@
         scrub: 0.8
       }
     })
-      .to(w1, { yPercent: 0, duration: 0.75, stagger: 0.05, ease: 'none' }, 0)
-      .to(w1, { yPercent: -100, duration: 0.75, stagger: 0.05, ease: 'none' }, 1.5)
-      .to(w2, { yPercent: 0, duration: 0.75, stagger: 0.05, ease: 'none' }, 2)
-      .to(w2, { yPercent: -100, duration: 0.75, stagger: 0.05, ease: 'none' }, 3.75);
+      .to(w1, { yPercent: 0, autoAlpha: 1, duration: 0.75, stagger: 0.05, ease: 'none' }, 0)
+      .to(w1, { yPercent: -OUT, autoAlpha: 0, duration: 0.75, stagger: 0.05, ease: 'none' }, 1.5)
+      .to(w2, { yPercent: 0, autoAlpha: 1, duration: 0.75, stagger: 0.05, ease: 'none' }, 2)
+      .to(w2, { yPercent: -OUT, autoAlpha: 0, duration: 0.75, stagger: 0.05, ease: 'none' }, 3.75);
 
     gsap.fromTo($root.find('.s-about-marquee__img'), { scale: 1 }, {
       scale: 1.15,
