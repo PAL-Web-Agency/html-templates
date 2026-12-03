@@ -278,14 +278,6 @@
   .s-pj-gallery__item--1 { grid-row: span 2; }
   .s-pj-gallery__item--4, .s-pj-gallery__item--5, .s-pj-gallery__item--6 { grid-column: span 2; }
 }
-.lightbox { position: fixed; inset: 0; z-index: 1050; display: grid; place-items: center; padding: 60px 16px; background: rgba(10, 12, 14, .94); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
-.lightbox.is-open { opacity: 1; visibility: visible; }
-.lightbox__img { max-width: 100%; max-height: 100%; object-fit: contain; }
-.lightbox button { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; border: 0; background: rgba(255, 255, 255, .1); color: var(--white); font-size: 20px; cursor: pointer; transition: background .2s; }
-.lightbox button:hover { background: var(--accent); }
-.lightbox__close { top: 12px; right: 12px; }
-.lightbox__nav--prev { left: 12px; top: 50%; margin-top: -24px; }
-.lightbox__nav--next { right: 12px; top: 50%; margin-top: -24px; }
 
 /* ===== chi-tiet-du-an/04-related ===== */
 .s-pj-related { background: var(--paper); }

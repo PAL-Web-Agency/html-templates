@@ -110,37 +110,20 @@
 (function ($) {
   'use strict';
   $(function () {
-    var $links = $('.js-gallery a');
-    var $box = $('.lightbox');
-    if (!$links.length || !$box.length) return;
-    var $img = $box.find('.lightbox__img');
-    var index = 0;
-
-    function show(i) {
-      index = (i + $links.length) % $links.length;
-      var $a = $links.eq(index);
-      $img.attr({ src: $a.attr('href'), alt: $a.find('img').attr('alt') });
-    }
-    function open(i) {
-      show(i);
-      $box.addClass('is-open').attr('aria-hidden', 'false');
-      $('body').addClass('nav-open');
-    }
-    function close() {
-      $box.removeClass('is-open').attr('aria-hidden', 'true');
-      $('body').removeClass('nav-open');
-    }
-
-    $links.on('click', function (e) { e.preventDefault(); open($links.index(this)); });
-    $box.find('.lightbox__close').on('click', close);
-    $box.find('.lightbox__nav--prev').on('click', function () { show(index - 1); });
-    $box.find('.lightbox__nav--next').on('click', function () { show(index + 1); });
-    $box.on('click', function (e) { if (e.target === this) close(); });
-    $(document).on('keydown', function (e) {
-      if (!$box.hasClass('is-open')) return;
-      if (e.key === 'Escape') close();
-      if (e.key === 'ArrowLeft') show(index - 1);
-      if (e.key === 'ArrowRight') show(index + 1);
+    var $links = $('[data-fancybox="pj-gallery"]');
+    if (!$links.length || !$.fancybox) return;
+    $links.fancybox({
+      loop: true,
+      animationEffect: 'zoom-in-out',
+      transitionEffect: 'slide',
+      buttons: ['zoom', 'slideShow', 'fullScreen', 'thumbs', 'close'],
+      lang: 'vi',
+      i18n: {
+        vi: {
+          CLOSE: 'Đóng', NEXT: 'Ảnh sau', PREV: 'Ảnh trước', ERROR: 'Không tải được ảnh.',
+          PLAY_START: 'Trình chiếu', PLAY_STOP: 'Dừng', FULL_SCREEN: 'Toàn màn hình', THUMBS: 'Ảnh thu nhỏ', ZOOM: 'Phóng to'
+        }
+      }
     });
   });
 })(jQuery);

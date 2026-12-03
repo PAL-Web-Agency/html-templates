@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/vendor/aos/aos.css">
   <link rel="stylesheet" href="assets/css/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/vendor/fancybox/jquery.fancybox.min.css">
   <link rel="stylesheet" href="assets/css/theme.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -102,20 +103,14 @@
 <!-- 03-gallery -->
 <section class="s-pj-gallery">
   <div class="container">
-    <div class="s-pj-gallery__grid js-gallery">
-      <a class="s-pj-gallery__item s-pj-gallery__item--1" href="assets/images/pj-1.jpg" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/pj-1.jpg" alt="Biệt thự vườn Ea Tam – ảnh 1" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
-      <a class="s-pj-gallery__item s-pj-gallery__item--2" href="assets/images/pj-6.jpg" data-aos="fade-up" data-aos-delay="60"><img src="assets/images/pj-6.jpg" alt="Biệt thự vườn Ea Tam – ảnh 2" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
-      <a class="s-pj-gallery__item s-pj-gallery__item--3" href="assets/images/in-living.jpg" data-aos="fade-up" data-aos-delay="120"><img src="assets/images/in-living.jpg" alt="Biệt thự vườn Ea Tam – ảnh 3" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
-      <a class="s-pj-gallery__item s-pj-gallery__item--4" href="assets/images/in-kitchen-2.jpg" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/in-kitchen-2.jpg" alt="Biệt thự vườn Ea Tam – ảnh 4" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
-      <a class="s-pj-gallery__item s-pj-gallery__item--5" href="assets/images/in-bath.jpg" data-aos="fade-up" data-aos-delay="60"><img src="assets/images/in-bath.jpg" alt="Biệt thự vườn Ea Tam – ảnh 5" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
-      <a class="s-pj-gallery__item s-pj-gallery__item--6" href="assets/images/pj-10.jpg" data-aos="fade-up" data-aos-delay="120"><img src="assets/images/pj-10.jpg" alt="Biệt thự vườn Ea Tam – ảnh 6" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
+    <div class="s-pj-gallery__grid">
+      <a class="s-pj-gallery__item s-pj-gallery__item--1" href="assets/images/pj-1.jpg" data-fancybox="pj-gallery" data-caption="Biệt thự vườn Ea Tam – ảnh 1/6" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/pj-1.jpg" alt="Biệt thự vườn Ea Tam – ảnh 1" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
+      <a class="s-pj-gallery__item s-pj-gallery__item--2" href="assets/images/pj-6.jpg" data-fancybox="pj-gallery" data-caption="Biệt thự vườn Ea Tam – ảnh 2/6" data-aos="fade-up" data-aos-delay="60"><img src="assets/images/pj-6.jpg" alt="Biệt thự vườn Ea Tam – ảnh 2" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
+      <a class="s-pj-gallery__item s-pj-gallery__item--3" href="assets/images/in-living.jpg" data-fancybox="pj-gallery" data-caption="Biệt thự vườn Ea Tam – ảnh 3/6" data-aos="fade-up" data-aos-delay="120"><img src="assets/images/in-living.jpg" alt="Biệt thự vườn Ea Tam – ảnh 3" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
+      <a class="s-pj-gallery__item s-pj-gallery__item--4" href="assets/images/in-kitchen-2.jpg" data-fancybox="pj-gallery" data-caption="Biệt thự vườn Ea Tam – ảnh 4/6" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/in-kitchen-2.jpg" alt="Biệt thự vườn Ea Tam – ảnh 4" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
+      <a class="s-pj-gallery__item s-pj-gallery__item--5" href="assets/images/in-bath.jpg" data-fancybox="pj-gallery" data-caption="Biệt thự vườn Ea Tam – ảnh 5/6" data-aos="fade-up" data-aos-delay="60"><img src="assets/images/in-bath.jpg" alt="Biệt thự vườn Ea Tam – ảnh 5" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
+      <a class="s-pj-gallery__item s-pj-gallery__item--6" href="assets/images/pj-10.jpg" data-fancybox="pj-gallery" data-caption="Biệt thự vườn Ea Tam – ảnh 6/6" data-aos="fade-up" data-aos-delay="120"><img src="assets/images/pj-10.jpg" alt="Biệt thự vườn Ea Tam – ảnh 6" loading="lazy"><span><i class="fa-solid fa-expand"></i></span></a>
     </div>
-  </div>
-  <div class="lightbox" aria-hidden="true">
-    <button class="lightbox__close" type="button" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
-    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Ảnh trước"><i class="fa-solid fa-chevron-left"></i></button>
-    <img class="lightbox__img" src="assets/images/pj-1.jpg" alt="">
-    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Ảnh sau"><i class="fa-solid fa-chevron-right"></i></button>
   </div>
 </section>
 
@@ -240,6 +235,7 @@
 <script src="assets/vendor/jquery/jquery.min.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/fancybox/jquery.fancybox.min.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
