@@ -344,11 +344,6 @@
 .s-product__sizes button { padding: .55rem 1.2rem; font: inherit; font-weight: 600; color: var(--second-color); background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius-sm); cursor: pointer; }
 .s-product__sizes button.is-active { border-color: var(--second-color); box-shadow: inset 0 0 0 1px var(--second-color); background: var(--primary-color-opacity); }
 .s-product__buy { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.75rem; }
-.s-product__qty { display: flex; align-items: center; background: #fff; border: 1.5px solid var(--line); border-radius: 999px; }
-.s-product__qty button { width: 44px; height: 48px; color: var(--second-color); background: none; border: 0; cursor: pointer; }
-.s-product__qty input { width: 44px; font: inherit; font-weight: 600; text-align: center; color: var(--second-color); background: none; border: 0; -moz-appearance: textfield; }
-.s-product__qty input::-webkit-outer-spin-button,
-.s-product__qty input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .s-product__perks { margin: 0 0 1.25rem; padding: 1.25rem 1.4rem; list-style: none; background: #fff; border: 1px dashed var(--line); border-radius: var(--radius-sm); }
 .s-product__perks li { display: flex; gap: .75rem; padding: .3rem 0; font-size: .92rem; }
 .s-product__perks i { width: 18px; margin-top: .3rem; color: var(--third-color); }

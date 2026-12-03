@@ -33,34 +33,6 @@
   });
 })(jQuery);
 
-/* ===== shared/cart ===== */
-(function ($) {
-  'use strict';
-  $(function () {
-    var KEY = 'ongray-cart';
-    var $count = $('.js-cart-count');
-    var $toast = $('.js-toast');
-    var timer;
-
-    function read() { try { return parseInt(localStorage.getItem(KEY), 10) || 0; } catch (e) { return 0; } }
-    function write(n) { try { localStorage.setItem(KEY, n); } catch (e) { /* bỏ qua */ } }
-    function render() { var n = read(); $count.text(n > 0 ? n : ''); }
-
-    render();
-
-    $(document).on('click', '.js-add-cart', function () {
-      var $btn = $(this);
-      var qty = parseInt($btn.closest('.s-product__info').find('.js-qty input').val(), 10) || 1;
-      write(read() + qty);
-      render();
-      $toast.find('.js-toast-text').text('Đã thêm ' + qty + ' × ' + ($btn.data('name') || 'sản phẩm') + ' vào giỏ');
-      $toast.addClass('is-show');
-      clearTimeout(timer);
-      timer = setTimeout(function () { $toast.removeClass('is-show'); }, 3200);
-    });
-  });
-})(jQuery);
-
 /* ===== shared/footer ===== */
 (function ($) {
   'use strict';
@@ -168,12 +140,6 @@
       $('.js-price').text($b.data('price'));
       $('.js-price-note').text($b.data('note'));
     });
-
-    $('.js-qty').on('click', 'button', function () {
-      var $input = $(this).siblings('input');
-      var v = (parseInt($input.val(), 10) || 1) + parseInt($(this).data('step'), 10);
-      $input.val(Math.min(50, Math.max(1, v)));
-    });
   });
 })(jQuery);
 
@@ -208,11 +174,7 @@
       var ok = nameOk && phoneOk;
       $form.find('.js-form-note').toggleClass('is-ok', ok).toggleClass('is-error', !ok)
         .text(ok ? 'Đã nhận đơn! Chúng tôi sẽ gọi xác nhận trong 15 phút.' : 'Bạn điền giúp họ tên và số điện thoại 10 số nhé.');
-      if (ok) {
-        $form[0].reset();
-        try { localStorage.removeItem('ongray-cart'); } catch (err) { /* bỏ qua */ }
-        $('.js-cart-count').text('');
-      }
+      if (ok) $form[0].reset();
     });
   });
 })(jQuery);
