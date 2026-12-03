@@ -15,7 +15,7 @@
 .s-hero__score {
   position: absolute;
   z-index: 1;
-  right: 16px;
+  left: 16px;
   bottom: 16px;
   width: 230px;
   padding: 16px 18px;
@@ -57,7 +57,7 @@
   .s-hero__copy { display: flex; flex-direction: column; justify-content: center; padding: 72px 56px 72px max(15px, calc((100vw - 1210px) / 2)); }
   .s-hero__title { font-size: 104px; }
   .s-hero__media { min-height: 0; }
-  .s-hero__score { right: 32px; bottom: 32px; width: 260px; }
+  .s-hero__score { left: 32px; bottom: 32px; width: 260px; }
 }
 @media (min-width: 1400px) { .s-hero__title { font-size: 124px; } }
 
