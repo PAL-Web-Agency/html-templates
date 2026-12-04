@@ -40,7 +40,7 @@
       var name = $.trim($(this).find('[name="name"]').val() || '');
       var phone = String($(this).find('[name="phone"]').val() || '').replace(/[\s.-]/g, '');
       if (!name) {
-        $note.addClass('is-error').text('Cho Tinh Tươm xin tên để tiện xưng hô nhé.');
+        $note.addClass('is-error').text('Cho chúng tôi xin tên để tiện xưng hô nhé.');
         return;
       }
       if (!/^0\d{9}$/.test(phone)) {
