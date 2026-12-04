@@ -1,7 +1,8 @@
 /* ===== home/01-hero ===== */
 .s-home-hero { position: relative; background: var(--c-sand); }
 .s-home-hero__copy { padding: 48px 0 120px; }
-.s-home-hero h1 { font-size: 40px; font-weight: 900; }
+.s-home-hero h1 { font-size: 33px; font-weight: 900; }
+@media (min-width: 420px) { .s-home-hero h1 { font-size: 40px; } }
 .s-home-hero h1 em { display: block; font-style: normal; color: var(--c-primary); }
 .s-home-hero__copy > p { margin-top: 20px; max-width: 560px; font-size: 17px; }
 .s-home-hero__facts { display: grid; gap: 10px; margin-top: 24px; }
