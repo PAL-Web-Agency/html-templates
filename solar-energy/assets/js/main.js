@@ -41,7 +41,7 @@
         $note.addClass('is-error').text('Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).');
         return;
       }
-      $note.removeClass('is-error').text('Đã nhận! Kỹ sư Tấm Nắng sẽ gọi lại cho ' + name + ' trong giờ làm việc.');
+      $note.removeClass('is-error').text('Đã nhận! Kỹ sư của chúng tôi sẽ gọi lại cho ' + name + ' trong giờ làm việc.');
       this.reset();
     });
   });

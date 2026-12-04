@@ -104,6 +104,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-size: 15px;
   font-weight: 700;
   line-height: 1.2;
+  white-space: nowrap;
   color: var(--c-white);
   background: var(--c-accent);
   border: 2px solid var(--c-accent);
@@ -157,7 +158,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .logo:hover { color: var(--c-heading); }
 .logo__mark { flex: none; width: 42px; height: 42px; }
 .logo__text { display: flex; flex-direction: column; line-height: 1.05; }
-.logo__name { font-size: 21px; font-weight: 900; letter-spacing: -.03em; }
+.logo__name { white-space: nowrap; font-size: 21px; font-weight: 900; letter-spacing: -.03em; }
 .logo__name span { color: var(--c-accent); }
 .logo__sub { margin-top: 3px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--c-muted); }
 .logo--light,
@@ -298,6 +299,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .s-header__nav { display: none; }
 .s-header__nav ul { display: flex; gap: 4px; }
 .s-header__nav a {
+  white-space: nowrap;
   position: relative;
   display: block;
   padding: 8px 14px;
