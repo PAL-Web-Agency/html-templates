@@ -353,6 +353,22 @@ body[data-aos-easing="circ-out"] [data-aos] {
   align-items: center;
   padding-bottom: calc(var(--display-1) * .06);
 }
+.s-footer__copy {
+  margin: 0;
+  padding-bottom: 1.6rem;
+  color: var(--color-wood);
+  font-family: var(--font-text);
+  font-size: var(--p-size);
+  line-height: 1.6;
+  text-align: center;
+}
+.s-footer__copy a {
+  color: inherit;
+  font-weight: 600;
+}
+.s-footer__copy a:hover {
+  text-decoration: underline;
+}
 .s-footer__marquee {
   width: 100%;
   border-radius: var(--radius);
