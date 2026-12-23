@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Đặt phòng | PAL Homestay</title>
+  <meta name="description" content="Xem phòng còn trống theo từng giờ, chọn phòng và đặt ngay trên web.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Đặt phòng | PAL Homestay">
+  <meta property="og:description" content="Xem phòng còn trống theo từng giờ, chọn phòng và đặt ngay trên web.">
+  <meta property="og:image" content="assets/seo/og-image.webp">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="theme-color" content="#96B85F">
+  <link rel="icon" type="image/svg+xml" href="assets/seo/favicon.svg">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr-only sr-only-focusable" href="#main">Bỏ qua đến nội dung chính</a>
+<!-- shared/header -->
+<header class="s-header">
+  <div class="wrap s-header__bar">
+    <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2B201D"/><path d="M11 24V8h6.2c3.4 0 5.6 2 5.6 5s-2.2 5-5.6 5H11" fill="none" stroke="#96B85F" stroke-width="3" stroke-linejoin="round"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+    <nav class="s-header__nav collapse" id="header-nav" aria-label="Menu chính">
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="phong.html">Phòng</a></li>
+        <li><a href="bang-gia.html">Bảng giá</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+        <li class="d-lg-none"><a href="dat-phong.html" class="is-active" aria-current="page">Đặt phòng</a></li>
+      </ul>
+    </nav>
+    <a class="s-header__cta btn-moon" href="dat-phong.html">Đặt phòng</a>
+    <button class="s-header__toggle" type="button" data-toggle="collapse" data-target="#header-nav" aria-controls="header-nav" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+<!-- 01-book -->
+<section class="s-book">
+  <div class="wrap js-flow">
+    <h1>Đặt phòng</h1>
+    <form class="s-book__in js-book" novalidate>
+      <div class="s-book__flow">
+        <fieldset class="bk-step">
+          <legend>Chọn phòng</legend>
+          <div class="bk-rooms">
+            <label class="bk-room"><input type="radio" name="phong" value="suoi"><span class="bk-room__box"><img src="assets/images/suoi-phong.webp" alt=""><span class="bk-room__tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bk-room__text"><b>Nhà bên suối</b><span>Nhà gỗ sát suối, có võng</span><strong class="num" data-price="suoi"></strong></span></span></label>
+            <label class="bk-room"><input type="radio" name="phong" value="vip"><span class="bk-room__box"><img src="assets/images/vip.webp" alt=""><span class="bk-room__tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bk-room__text"><b>Phòng VIP</b><span>Rộng nhất, có sofa và TV</span><strong class="num" data-price="vip"></strong></span></span></label>
+            <label class="bk-room"><input type="radio" name="phong" value="nho"><span class="bk-room__box"><img src="assets/images/nho.webp" alt=""><span class="bk-room__tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bk-room__text"><b>Phòng nhỏ</b><span>Gọn cho hai người</span><strong class="num" data-price="nho"></strong></span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="bk-step">
+          <legend>Ở bao lâu</legend>
+          <div class="bk-seg">
+            <label><input type="radio" name="kieu" value="gio"><span>Theo giờ</span></label>
+            <label><input type="radio" name="kieu" value="dem"><span>Qua đêm</span></label>
+            <label><input type="radio" name="kieu" value="ngay"><span>Ngày đêm</span></label>
+          </div>
+          <div class="bk-packs js-packs" role="group" aria-label="Số giờ">
+            <label><input type="radio" name="dai" value="1"><span><b>1 giờ</b><small class="num" data-pack="1"></small></span></label>
+            <label><input type="radio" name="dai" value="2"><span><b>2 giờ</b><small class="num" data-pack="2"></small></span></label>
+            <label><input type="radio" name="dai" value="3"><span><b>3 giờ</b><small class="num" data-pack="3"></small></span></label>
+            <label><input type="radio" name="dai" value="combo"><span><b>3 giờ + mì, nước</b><small class="num" data-pack="combo"></small></span></label>
+          </div>
+          <p class="bk-line js-dem-info" hidden>Nhận phòng từ 22:00, trả phòng trước 10:00 sáng hôm sau.</p>
+          <div class="bk-line js-ngay-info" hidden><span>Nhận phòng từ 14:00, trả phòng trước 12:00 ngày cuối.</span><div class="bk-stepper js-songay" role="group" aria-label="Số ngày đêm"><button type="button" data-step="-1" aria-label="Bớt một ngày">−</button><output class="num" aria-live="polite"></output><button type="button" data-step="1" aria-label="Thêm một ngày">+</button></div></div>
+        </fieldset>
+
+        <section class="bk-step js-when" aria-labelledby="bk-when">
+          <h2 class="bk-step__h" id="bk-when">Ngày và giờ đến</h2>
+          <div class="bk-when">
+            <div class="bk-cal">
+              <div class="bk-cal__bar"><button type="button" class="js-prev" aria-label="Tháng trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><b class="js-month" aria-live="polite"></b><button type="button" class="js-next" aria-label="Tháng sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+              <div class="bk-cal__dow" aria-hidden="true"><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span></div>
+              <div class="bk-cal__days num"></div>
+            </div>
+            <div class="bk-times"></div>
+          </div>
+        </section>
+
+        <section class="bk-step js-info" aria-labelledby="bk-info">
+          <h2 class="bk-step__h" id="bk-info">Thông tin của bạn</h2>
+          <div class="bk-info">
+            <div class="f-field"><label for="bk-ten">Tên bạn</label><input id="bk-ten" name="name" type="text" autocomplete="name" aria-describedby="bk-ten-err"><p class="bk-err" id="bk-ten-err"></p></div>
+            <div class="f-field"><label for="bk-sdt">Số điện thoại</label><input id="bk-sdt" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="bk-sdt-err"><p class="bk-err" id="bk-sdt-err"></p></div>
+            <div class="f-field bk-info__note"><label for="bk-ghichu">Ghi chú (nếu có)</label><textarea id="bk-ghichu" name="note" rows="3"></textarea></div>
+            <div class="bk-guests"><span>Số người</span><div class="bk-stepper js-khach" role="group" aria-label="Số người"><button type="button" data-step="-1" aria-label="Bớt một người">−</button><output class="num" aria-live="polite"></output><button type="button" data-step="1" aria-label="Thêm một người">+</button></div><small class="js-guest-note"></small></div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="bk-sum" aria-label="Tóm tắt đặt phòng">
+        <img class="js-s-img" src="assets/images/suoi-phong.webp" alt="">
+        <div class="bk-sum__body">
+          <h2 class="js-s-room"></h2>
+          <dl class="num">
+            <div><dt>Nhận</dt><dd class="js-s-in"></dd></div>
+            <div><dt>Trả</dt><dd class="js-s-out"></dd></div>
+          </dl>
+          <dl class="num bk-sum__price">
+            <div><dt class="js-s-pack"></dt><dd class="js-s-base"></dd></div>
+            <div class="js-s-extra-row" hidden><dt class="js-s-extra-label"></dt><dd class="js-s-extra"></dd></div>
+            <div class="bk-sum__total"><dt>Tổng</dt><dd class="js-s-total"></dd></div>
+          </dl>
+          <button class="btn-moon js-submit" type="submit">Chọn giờ đến</button>
+          <p class="bk-sum__note"><span class="js-s-later" hidden>Chưa gồm phụ thu từ người thứ 3.<br></span>Thanh toán khi nhận phòng.</p>
+        </div>
+      </aside>
+    </form>
+    <div class="bk-mine" hidden><h2>Phòng bạn đã đặt</h2><ul></ul></div>
+    <p class="bk-demo">Lịch phòng trên bản demo này là dữ liệu mẫu.</p>
+  </div>
+
+  <div class="wrap js-done" hidden>
+    <div class="bk-done">
+      <svg class="bk-done__icon" viewBox="0 0 120 108" aria-hidden="true">
+        <circle cx="88" cy="32" r="22" fill="#F5A33A"/>
+        <path d="M26 50L60 20l34 30v44a8 8 0 0 1-8 8H34a8 8 0 0 1-8-8z" fill="#96B85F"/>
+        <path d="M14 58L60 17l46 41" fill="none" stroke="#2B201D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="bk-done__check" pathLength="1" d="M43 72l12 12 23-25" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h1 tabindex="-1">Đặt phòng thành công</h1>
+      <p>Cảm ơn <b class="js-d-ten"></b>. Mã đặt phòng của bạn là <b class="js-d-ma num"></b>.</p>
+      <div class="bk-done__card">
+        <img class="js-d-img" src="assets/images/suoi-phong.webp" alt="">
+        <div class="bk-done__body">
+          <h2 class="js-d-phong"></h2>
+          <dl class="num">
+            <div><dt>Nhận phòng</dt><dd class="js-d-in"></dd></div>
+            <div><dt>Trả phòng</dt><dd class="js-d-out"></dd></div>
+            <div><dt>Thuê</dt><dd class="js-d-goi"></dd></div>
+            <div><dt>Số người</dt><dd class="js-d-khach"></dd></div>
+            <div><dt>Số điện thoại</dt><dd class="js-d-sdt"></dd></div>
+            <div class="js-d-note-row"><dt>Ghi chú</dt><dd class="js-d-note"></dd></div>
+            <div class="bk-done__total"><dt>Tổng</dt><dd class="js-d-tong"></dd></div>
+          </dl>
+          <p class="js-d-later">Chưa gồm phụ thu từ người thứ 3.</p>
+        </div>
+      </div>
+      <p>Thanh toán khi nhận phòng. Cần đổi giờ hoặc huỷ, bạn gọi <a href="tel:0589888579">0589 888 579</a>.</p>
+      <div class="bk-done__act"><button class="btn-moon js-again" type="button">Đặt phòng khác</button><a class="btn-line" href="index.html">Về trang chủ</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- shared/footer -->
+<footer class="s-footer">
+  <div class="wrap">
+    <div class="s-footer__top">
+      <div>
+        <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#96B85F"/><path d="M11 24V8h6.2c3.4 0 5.6 2 5.6 5s-2.2 5-5.6 5H11" fill="none" stroke="#2B201D" stroke-width="3" stroke-linejoin="round"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+        <p>Homestay bên suối, phòng có máy chiếu phim.<br>Mở cửa 24/24.</p>
+      </div>
+      <ul>
+        <li><a href="phong.html#suoi">Nhà bên suối</a></li>
+        <li><a href="phong.html#vip">Phòng VIP</a></li>
+        <li><a href="phong.html#nho">Phòng nhỏ</a></li>
+        <li><a href="bang-gia.html">Bảng giá</a></li>
+        <li><a href="https://www.facebook.com/palwebagency" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <address>
+        <a class="s-footer__phone" href="tel:0589888579">0589 888 579</a>
+        217 Trần Quốc Toản, Ea Drăng, Đắk Lắk<br>
+        <a href="mailto:palwebagency@gmail.com">palwebagency@gmail.com</a>
+      </address>
+    </div>
+    <div class="s-footer__bottom">
+      <p>© <span class="js-year">2026</span> <a href="https://palwebagency.com" target="_blank" rel="noopener">PAL Web Agency</a></p>
+      <p>Hotline: <a href="tel:0397800195">039 780 0195</a> - <a href="tel:0397111570">039 711 1570</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- shared/bookbar -->
+<div class="bk-bar"><span class="num"><b class="js-bar-total"></b><small class="js-bar-info"></small></span><button class="btn-moon js-bar-go" type="button"></button></div>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
