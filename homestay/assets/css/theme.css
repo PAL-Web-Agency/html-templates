@@ -1,0 +1,121 @@
+/* ===== base ===== */
+/* Phudu (tiêu đề), Hanken Grotesk (nội dung), tự host, font biến thiên */
+@font-face { font-family: "Phudu"; font-weight: 400 800; font-display: swap; src: url(../fonts/phudu-vietnamese.woff2) format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Phudu"; font-weight: 400 800; font-display: swap; src: url(../fonts/phudu-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Phudu"; font-weight: 400 800; font-display: swap; src: url(../fonts/phudu-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400 700; font-display: swap; src: url(../fonts/hanken-grotesk-vietnamese.woff2) format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400 700; font-display: swap; src: url(../fonts/hanken-grotesk-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400 700; font-display: swap; src: url(../fonts/hanken-grotesk-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* Màu lấy từ logo fanpage: lá xanh, trăng cam, nâu đen */
+:root {
+  --leaf: #96b85f;
+  --leaf-soft: #e6eed8;
+  --leaf-deep: #3f661f;
+  --moon: #f5a33a;
+  --moon-dark: #e58e1c;
+  --bark: #2b201d;
+  --night: #1a1312;
+  --muted: #655a55;
+  --line: #dcd9d3;
+  --red: #a8291c;
+  --head: "Phudu", "Arial Narrow", Arial, sans-serif;
+  --body: "Hanken Grotesk", "Segoe UI", Roboto, Arial, sans-serif;
+  --roof: 27%;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; font-family: var(--body); font-size: 17px; font-weight: 450; line-height: 1.6; color: var(--bark); background: #fff; }
+h1, h2, h3 { margin: 0; font-family: var(--head); font-weight: 700; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: 42px; }
+h2 { font-size: 34px; }
+h3 { font-size: 24px; }
+p { margin: 0; text-wrap: pretty; }
+ul { margin: 0; padding: 0; list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { color: inherit; text-decoration-thickness: 2px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--bark); outline-offset: 2px; }
+::selection { background: var(--moon); color: var(--bark); }
+.wrap { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 20px; }
+.num { font-variant-numeric: tabular-nums; }
+@media (min-width: 768px) { h1 { font-size: 64px; } h2 { font-size: 50px; } h3 { font-size: 30px; } .wrap { padding: 0 36px; } }
+
+/* Nút: moon = hành động chính, line = phụ */
+.btn-moon, .btn-line { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 8px 26px; border: 2px solid var(--bark); border-radius: 6px; font-weight: 650; line-height: 1.25; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .15s, color .15s; }
+.btn-moon { background: var(--moon); border-color: var(--moon); color: var(--bark); }
+.btn-moon:hover { background: var(--moon-dark); border-color: var(--moon-dark); text-decoration: none; }
+.btn-line { background: transparent; }
+.btn-line:hover { background: var(--bark); color: #fff; text-decoration: none; }
+
+/* Khung ảnh mái nhà chữ A, giống dãy nhà bên suối: lớp ngoài là mái nâu, lớp trong là ảnh */
+.house { position: relative; display: block; overflow: hidden; background: var(--bark); clip-path: polygon(50% 0, 100% var(--roof), 100% 100%, 0 100%, 0 var(--roof)); }
+.house img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; clip-path: polygon(50% 5%, 100% calc(var(--roof) + 5%), 100% 100%, 0 100%, 0 calc(var(--roof) + 5%)); }
+
+/* ===== shared/header ===== */
+.s-header { position: sticky; top: 0; z-index: 30; background: #fff; }
+.s-header__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; min-height: 72px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo:hover { text-decoration: none; }
+.logo__mark { width: 42px; height: 42px; }
+.logo__name { display: block; font-size: 23px; font-weight: 700; line-height: 1; letter-spacing: -.01em; }
+.logo__sub { display: block; margin-top: 4px; font-size: 13px; font-weight: 500; line-height: 1; }
+.s-header__toggle { min-height: 44px; margin-left: auto; padding: 0 16px; border: 2px solid var(--bark); border-radius: 6px; background: #fff; font-weight: 650; }
+.s-header__nav { flex-basis: 100%; order: 5; }
+.s-header__nav ul { padding: 4px 0 18px; }
+/* Hover và trang đang xem dùng chung một gạch chân cam */
+.s-header__nav a, .s-header__nav a:hover { display: block; padding: 11px 0; font-weight: 600; text-decoration: underline 4px transparent; text-underline-offset: 8px; transition: text-decoration-color .15s; }
+.s-header__nav a:hover, .s-header__nav a:focus-visible, .s-header__nav a.is-active { text-decoration-color: var(--moon); }
+.s-header__cta { display: none; }
+@media (min-width: 992px) {
+  .s-header__bar { min-height: 84px; }
+  .s-header__toggle { display: none; }
+  .s-header__nav, .s-header__nav.collapse:not(.show) { display: block; flex: 1; order: 0; }
+  .s-header__nav ul { display: flex; justify-content: flex-end; gap: 32px; padding: 0 14px 0 0; }
+  .s-header__cta { display: inline-flex; min-height: 46px; }
+}
+
+/* ===== shared/footer ===== */
+.s-footer { padding: 56px 0 28px; background: var(--bark); color: #fff; }
+.s-footer__top { display: grid; gap: 36px; }
+.s-footer p, .s-footer address { margin: 0; color: #ddd3ce; }
+.s-footer .logo { margin-bottom: 16px; color: #fff; }
+.s-footer li { padding: 4px 0; }
+.s-footer__phone { display: block; margin-bottom: 8px; font-family: var(--head); font-size: 32px; font-weight: 700; line-height: 1.1; color: #fff; text-decoration: none; }
+.s-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; margin-top: 44px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .2); font-size: 15px; }
+@media (min-width: 768px) { .s-footer__top { grid-template-columns: 1.4fr 1fr 1.5fr; } }
+
+/* ===== shared/callbar ===== */
+.s-callbar { position: fixed; z-index: 25; left: 0; right: 0; bottom: 0; display: flex; background: var(--bark); color: #fff; }
+.s-callbar a { flex: 1; padding: 15px 6px; font-weight: 650; text-align: center; text-decoration: none; }
+.s-callbar a:last-child { flex: 1.5; background: var(--moon); color: var(--bark); }
+@media (max-width: 767px) { body { padding-bottom: 57px; } }
+@media (min-width: 768px) { .s-callbar { display: none; } }
+
+/* ===== shared/form ===== */
+.f-field { margin-bottom: 16px; }
+.f-field label { display: block; margin-bottom: 5px; font-weight: 650; }
+.f-field input, .f-field select, .f-field textarea { display: block; width: 100%; min-height: 50px; padding: 10px 14px; border: 1.5px solid #8b807b; border-radius: 6px; background: #fff; }
+.f-field input:focus, .f-field select:focus, .f-field textarea:focus { border-color: var(--bark); outline: 2px solid var(--bark); outline-offset: 0; }
+.f-field.is-error input { border-color: var(--red); }
+.f-msg { min-height: 1.6em; margin-top: 10px; font-weight: 600; color: var(--leaf-deep); }
+.f-msg.is-error { color: var(--red); }
+
+/* ===== shared/price ===== */
+.t-price { width: 100%; border-collapse: collapse; }
+.t-price th, .t-price td { padding: 13px 8px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+.t-price th:first-child { padding-left: 0; text-align: left; }
+.t-price thead th { border-bottom: 3px solid var(--bark); font-family: var(--head); font-size: 18px; font-weight: 700; line-height: 1.15; vertical-align: bottom; }
+.t-price tbody th { font-weight: 650; }
+.t-price small { display: block; font-size: 14px; font-weight: 450; color: var(--muted); }
+@media (min-width: 768px) { .t-price th, .t-price td { padding: 17px 16px; font-size: 19px; } .t-price thead th { font-size: 26px; } .t-price small { font-size: 15px; } }
+
+/* ===== shared/visit ===== */
+.s-visit { padding: 72px 0; }
+.s-visit__in { display: grid; gap: 28px; }
+.s-visit__addr { margin: 16px 0 8px; font-size: 21px; font-weight: 600; line-height: 1.4; }
+.s-visit__act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.s-visit__map { display: block; width: 100%; height: 340px; border: 0; border-radius: 6px; background: var(--leaf-soft); }
+@media (min-width: 992px) { .s-visit { padding: 110px 0; } .s-visit__in { grid-template-columns: 5fr 8fr; align-items: center; gap: 64px; } .s-visit__map { height: 440px; } }
