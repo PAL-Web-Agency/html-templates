@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Chi tiết nhà đất | PAL Nhà Đất</title>
+  <meta name="description" content="Sơ đồ thửa, số đo, giấy tờ, chi phí sang tên và cách tính tiền vay cho từng nhà đất.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chi tiết nhà đất | PAL Nhà Đất">
+  <meta property="og:description" content="Sơ đồ thửa, số đo, giấy tờ, chi phí sang tên và cách tính tiền vay cho từng nhà đất.">
+  <meta property="og:image" content="assets/seo/og-image.webp">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="theme-color" content="#10291F">
+  <link rel="icon" type="image/svg+xml" href="assets/seo/favicon.svg">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fancybox/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr-only sr-only-focusable" href="#main">Bỏ qua đến nội dung chính</a>
+<!-- shared/header -->
+<header class="s-header">
+  <div class="wrap s-header__bar">
+    <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#D32A4E"/><path d="M11 24V8h6.2c3.4 0 5.6 2 5.6 5s-2.2 5-5.6 5H11" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+      <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+    </a>
+    <nav class="s-header__nav collapse" id="header-nav" aria-label="Menu chính">
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="nha-dat.html" class="is-active">Nhà đất bán</a></li>
+        <li><a href="phan-lo.html">Đất phân lô</a></li>
+        <li><a href="can-biet.html">Cần biết khi mua</a></li>
+        <li><a href="ky-gui.html">Ký gửi</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <a class="s-header__cta btn-rose" href="tel:0589888579">0589 888 579</a>
+    <button class="s-header__toggle" type="button" data-toggle="collapse" data-target="#header-nav" aria-controls="header-nav" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+<!-- 01-detail: nội dung lấy từ listings.js theo ?id= -->
+<section class="s-detail">
+  <div class="wrap">
+    <p class="crumb"><a href="nha-dat.html">Nhà đất bán</a> / <span class="js-crumb"></span></p>
+    <div class="s-detail__grid">
+      <div class="s-detail__main">
+        <div class="js-media"></div>
+        <h2>Mô tả</h2>
+        <div class="s-detail__text js-mota"></div>
+        <h2>Thông số</h2>
+        <table class="t-facts"><tbody class="js-facts"></tbody></table>
+        <div class="js-plot"></div>
+        <h2>Chi phí sang tên</h2>
+        <dl class="s-calc__out js-tax"></dl>
+        <p class="note">Tính trên giá đăng bán. Chưa gồm phí công chứng và đo vẽ. Hai bên có thể thỏa thuận lại ai trả khoản nào.</p>
+        <h2>Tính tiền vay</h2>
+        <form class="s-calc js-calc">
+          <div class="f-field"><label for="v-tyle">Vay bao nhiêu</label><select id="v-tyle" name="tyle"><option value="30">30% giá</option><option value="50" selected>50% giá</option><option value="70">70% giá</option></select></div>
+          <div class="f-field"><label for="v-nam">Trả trong</label><select id="v-nam" name="nam"><option value="5">5 năm</option><option value="10">10 năm</option><option value="15" selected>15 năm</option><option value="20">20 năm</option></select></div>
+          <div class="f-field"><label for="v-lai">Lãi suất, % một năm</label><input id="v-lai" name="lai" type="text" inputmode="decimal" value="9"></div>
+          <dl class="s-calc__out js-calc-out" aria-live="polite"></dl>
+        </form>
+        <p class="note">Gốc trả đều mỗi tháng, lãi tính trên số nợ còn lại. Lãi suất là số ví dụ, hãy hỏi ngân hàng để có số đúng.</p>
+        <h2>Khu vực</h2>
+        <iframe class="s-map js-map" title="Bản đồ khu vực" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="note">Bản đồ chỉ khu vực chung. Vị trí chính xác gửi qua Zalo khi bạn hẹn xem.</p>
+      </div>
+      <aside class="s-side">
+        <h1 class="js-ten">Chi tiết nhà đất</h1>
+        <p class="s-side__where js-khu"></p>
+        <p class="s-side__price js-gia"></p>
+        <div class="s-side__act">
+          <a class="btn-rose" href="tel:0589888579">Gọi 0589 888 579</a>
+          <a class="btn-line" href="https://zalo.me/0589888579" target="_blank" rel="noopener">Nhắn Zalo</a>
+          <button class="btn-line js-luu" type="button" data-save="" aria-pressed="false">Lưu tin</button>
+        </div>
+        <form class="js-form" novalidate data-ok="Đã nhận, chúng tôi sẽ gọi lại để hẹn giờ.">
+          <h3>Hẹn đi xem</h3>
+          <div class="f-field"><label for="d-ten">Tên bạn</label><input id="d-ten" name="name" type="text" autocomplete="name" required></div>
+          <div class="f-field"><label for="d-sdt">Số điện thoại</label><input id="d-sdt" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          <button class="btn-line w-100" type="submit">Gửi lịch hẹn</button>
+          <p class="f-msg" role="status"></p>
+        </form>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 02-same -->
+<section class="s-same">
+  <div class="wrap">
+    <div class="sec__head"><h2>Tin gần giống</h2><a href="nha-dat.html">Xem tất cả nhà đất</a></div>
+    <ul class="grid-tin js-same"></ul>
+  </div>
+</section>
+</main>
+
+<!-- shared/footer -->
+<footer class="s-footer">
+  <div class="wrap">
+    <div class="s-footer__top">
+      <div>
+        <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><path d="M11 24V8h6.2c3.4 0 5.6 2 5.6 5s-2.2 5-5.6 5H11" fill="none" stroke="#D32A4E" stroke-width="3" stroke-linejoin="round"/></svg>
+      <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+    </a>
+        <p>Mua bán, ký gửi nhà đất ở Ea Drăng,<br>Buôn Hồ và Buôn Ma Thuột.</p>
+      </div>
+      <ul>
+        <li><a href="nha-dat.html?loai=dat-o">Đất ở</a></li>
+        <li><a href="nha-dat.html?loai=dat-vuon">Đất vườn, rẫy</a></li>
+        <li><a href="nha-dat.html?loai=nha">Nhà</a></li>
+        <li><a href="nha-dat.html?luu=1">Tin đã lưu</a></li>
+        <li><a href="https://www.facebook.com/palwebagency" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <address>
+        <a class="s-footer__phone" href="tel:0589888579">0589 888 579</a>
+        217 Trần Quốc Toản, Ea Drăng, Đắk Lắk<br>
+        <a href="mailto:palwebagency@gmail.com">palwebagency@gmail.com</a>
+      </address>
+    </div>
+    <div class="s-footer__bottom">
+      <p>© <span class="js-year">2026</span> <a href="https://palwebagency.com" target="_blank" rel="noopener">PAL Web Agency</a></p>
+      <p>Hotline: <a href="tel:0397800195">039 780 0195</a> - <a href="tel:0397111570">039 711 1570</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- shared/callbar -->
+<div class="s-callbar">
+  <a href="tel:0589888579">Gọi</a>
+  <a href="https://zalo.me/0589888579" target="_blank" rel="noopener">Zalo</a>
+  <a href="nha-dat.html">Xem nhà đất</a>
+</div>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/fancybox/jquery.fancybox.min.js"></script>
+  <script src="assets/js/listings.js"></script>
+  <script src="assets/js/plot.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
