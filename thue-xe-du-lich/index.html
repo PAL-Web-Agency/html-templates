@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>PAL Car | Thuê xe tự lái, xe du lịch có tài xế Đắk Lắk</title>
+  <meta name="description" content="Thuê xe tự lái và xe du lịch có tài xế ở Ea Drăng, Đắk Lắk. Chọn xe, chọn ngày và biết tổng tiền ngay.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PAL Car | Thuê xe tự lái, xe du lịch có tài xế Đắk Lắk">
+  <meta property="og:description" content="Thuê xe tự lái và xe du lịch có tài xế ở Ea Drăng, Đắk Lắk. Chọn xe, chọn ngày và biết tổng tiền ngay.">
+  <meta property="og:image" content="assets/seo/og-image.webp">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="theme-color" content="#0b4650">
+  <link rel="icon" type="image/svg+xml" href="assets/seo/favicon.svg">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr-only sr-only-focusable" href="#main">Bỏ qua đến nội dung chính</a>
+<!-- shared/header -->
+<header class="s-header">
+  <div class="wrap s-header__bar">
+    <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#ff7a2f"/><path d="M15 32V11h7.5a6.5 6.5 0 0 1 0 13H15" fill="none" stroke="#10262b" stroke-width="4.5" stroke-linejoin="round"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+    <nav class="s-header__nav" id="header-nav" aria-label="Menu chính">
+      <ul>
+        <li class="s-header__m"><a href="index.html" class="is-active" aria-current="page">Trang chủ</a></li>
+        <li><a href="xe.html">Xe cho thuê</a></li>
+        <li><a href="co-tai-xe.html">Thuê có tài xế</a></li>
+        <li><a href="bang-gia.html">Giá và thủ tục</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+        <li class="s-header__m"><a href="dat-xe.html">Đặt xe</a></li>
+      </ul>
+    </nav>
+    <div class="s-header__act"><a class="num" href="tel:0589888579">0589 888 579</a><a class="btn-main" href="dat-xe.html">Đặt xe</a></div>
+    <button class="s-header__toggle" type="button" aria-controls="header-nav" aria-expanded="false" aria-label="Mở menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- 01-hero -->
+<section class="s-hero">
+  <div class="s-hero__nen" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="s-hero__in">
+      <div class="s-hero__chu"><h1>Thuê xe ở Đắk Lắk, tự lái hoặc có tài xế</h1><p>Chọn xe, chọn ngày, biết tổng tiền ngay. Nhận xe tại Ea Drăng hoặc giao tận nơi.</p></div>
+      <div class="s-hero__xe"></div>
+      <div class="s-hero__ten" aria-live="polite"><h2></h2><p class="num"></p></div>
+      <div class="s-hero__ds" role="group" aria-label="Xem xe khác"></div>
+    </div>
+    <div class="s-dat-nhanh">
+      <div class="tabs js-tai" role="group" aria-label="Kiểu thuê"></div>
+      <div class="s-dat-nhanh__o">
+        <div class="f-field"><label for="h-xe">Loại xe</label><select id="h-xe" class="js-chon-xe"></select></div>
+        <div class="f-field"><label for="h-nhan">Ngày nhận</label><input id="h-nhan" class="js-nhan" type="date"></div>
+        <div class="f-field"><label for="h-tra">Ngày trả</label><input id="h-tra" class="js-tra" type="date"></div>
+        <div class="s-dat-nhanh__cuoi"><p class="s-dat-nhanh__tong"><b class="js-tong num"></b><span class="js-ngay"></span></p><a class="btn-main" href="dat-xe.html">Đặt xe <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+      <p class="s-dat-nhanh__ban js-ban" role="status" hidden></p>
+    </div>
+  </div>
+</section>
+
+<!-- 02-xe -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head"><h2 data-aos="rise">Xe đang cho thuê</h2><a class="btn-line" href="xe.html">Xem và lọc tất cả</a></div>
+    <div class="s-cards js-cards"></div>
+  </div>
+</section>
+
+<!-- 03-hai -->
+<section class="s-hai" aria-label="Hai kiểu thuê">
+  <div class="s-hai__in">
+    <a href="xe.html"><img src="assets/images/tay-ngoai-cua.webp" width="960" height="640" alt="Người ngồi trong xe đưa tay ra cửa sổ trên đường núi" loading="lazy"><div><h2>Tự lái</h2><p>Cần bằng lái hạng B, căn cước và 5 triệu tiền cọc. Mỗi ngày đi 300 km trong giá thuê.</p><span class="btn-main">Chọn xe tự lái <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+    <a href="co-tai-xe.html"><img src="assets/images/cam-lai.webp" width="1024" height="682" alt="Hai tay tài xế cầm vô lăng" loading="lazy"><div><h2>Có tài xế</h2><p>Không cần cọc. Tài xế quen đường đèo, đón tận nhà, chờ và đưa về.</p><span class="btn-main">Xem giá theo tuyến <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+  </div>
+</section>
+
+<!-- 04-buoc -->
+<section class="sec s-buoc">
+  <div class="wrap">
+    <div class="sec__head"><h2 data-aos="rise">Bốn bước để nhận xe</h2></div>
+    <div class="s-buoc__in">
+      <div class="s-buoc__anh" aria-hidden="true"></div>
+      <ol>
+        <li><img src="assets/images/ky-giay.webp" width="1400" height="933" alt="Khách ký giấy thuê xe" loading="lazy"><h3>Gửi giấy tờ, ký hợp đồng</h3><p>Chụp bằng lái và căn cước gửi qua Zalo. Hợp đồng ghi rõ giá, số km và phần bảo hiểm.</p></li>
+        <li><img src="assets/images/kiem-tra.webp" width="1800" height="1200" alt="Thợ kiểm tra gầm xe" loading="lazy"><h3>Kiểm tra xe cùng nhau</h3><p>Đi một vòng quanh xe, quay lại vết xước cũ, mức nhiên liệu và số km. Mỗi bên giữ một bản.</p></li>
+        <li><img src="assets/images/giao-chia-khoa.webp" width="1024" height="683" alt="Tay trao chìa khóa xe" loading="lazy"><h3>Nhận chìa khóa và đi</h3><p>Trên đường có chuyện gì, gọi 0589 888 579. Số cứu hộ dán sẵn trên kính lái.</p></li>
+        <li><img src="assets/images/lau-xe.webp" width="1800" height="1200" alt="Lau khô xe sau khi rửa" loading="lazy"><h3>Trả xe, nhận lại cọc</h3><p>Đổ nhiên liệu về mức lúc nhận. Xe không có vết mới thì trả cọc ngay tại chỗ.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 05-tuyen -->
+<section class="sec s-tuyen" id="gia-tuyen">
+  <div class="wrap">
+    <div class="sec__head"><div data-aos="rise"><h2>Thuê xe có tài xế theo tuyến</h2><p class="mt-3">Đón tại Ea Drăng. Giá gồm xe, tài xế và nhiên liệu đi về.</p></div>
+      <div class="tabs js-tuyen-xe" role="group" aria-label="Chọn cỡ xe"><button type="button" data-id="sedan" aria-pressed="false">Sedan</button><button type="button" data-id="bay" aria-pressed="true">7 chỗ</button><button type="button" data-id="sang" aria-pressed="false">Cao cấp</button></div></div>
+    <ul class="tuyen" aria-live="polite"></ul>
+    <p class="tuyen__ghi">Chưa gồm phí cầu đường, bến bãi và chỗ nghỉ của tài xế khi đi qua đêm.</p>
+  </div>
+</section>
+
+<!-- 06-gom -->
+<section class="sec s-gom">
+  <div class="wrap s-gom__in">
+    <div class="s-gom__anh" data-aos="open"><img src="assets/images/trong-xe.webp" width="1024" height="683" alt="Người lái xe trên đường nhiều cây xanh" loading="lazy"></div>
+    <div>
+      <h2 data-aos="rise">Giá thuê đã gồm những gì?</h2>
+      <div class="s-gom__cot">
+        <div><h3>Đã gồm</h3><ul><li>300 km mỗi ngày</li><li>Bảo hiểm bắt buộc và bảo hiểm vật chất xe</li><li>Rửa xe trước khi giao</li><li>Cho mượn ghế trẻ em</li></ul></div>
+        <div class="khong"><h3>Tính riêng</h3><ul><li>Xăng dầu</li><li>Phí cầu đường, gửi xe</li><li>Km vượt: 3.000đ mỗi km</li><li>Trả trễ: 100.000đ mỗi giờ</li></ul></div>
+      </div>
+      <p class="acts"><a class="btn-line" href="bang-gia.html">Xem đủ bảng giá</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- shared/map -->
+<section class="sec s-map">
+  <div class="wrap s-map__in">
+    <div data-aos="rise">
+      <h2>Nơi nhận và trả xe</h2>
+      <p class="s-map__dia">217 Trần Quốc Toản,<br>Ea Drăng, Đắk Lắk</p>
+      <p>Mở cửa 8:00 đến 18:30 mỗi ngày. Không tiện tới, chúng tôi giao và nhận xe tận nơi trong thị trấn với phí 100.000đ.</p>
+      <p class="acts"><a class="btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=217%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2C%20Ea%20Dr%C4%83ng%2C%20%C4%90%E1%BA%AFk%20L%E1%BA%AFk" target="_blank" rel="noopener">Chỉ đường</a><a class="btn-line" href="tel:0589888579">0589 888 579</a></p>
+    </div>
+    <iframe title="Bản đồ đến nơi nhận xe" src="https://maps.google.com/maps?q=217%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2C%20Ea%20Dr%C4%83ng%2C%20%C4%90%E1%BA%AFk%20L%E1%BA%AFk&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<!-- shared/band -->
+<section class="s-band">
+  <div class="wrap s-band__in">
+    <div><h2>Đã có ngày đi?</h2><p>Giữ xe trước để chắc có xe, nhất là cuối tuần và dịp lễ.</p><p class="acts"><a class="btn-main" href="dat-xe.html">Đặt xe <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn-line" href="https://zalo.me/0589888579" target="_blank" rel="noopener">Nhắn Zalo</a></p></div>
+    <div class="s-band__xe" data-aos="xe"><img src="assets/images/xe-cuv.webp" width="1000" height="429" alt="" loading="lazy"></div>
+  </div>
+</section>
+</main>
+
+<!-- shared/footer -->
+<footer class="s-footer">
+  <div class="wrap">
+    <div class="s-footer__top">
+      <div>
+        <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#ff7a2f"/><path d="M15 32V11h7.5a6.5 6.5 0 0 1 0 13H15" fill="none" stroke="#10262b" stroke-width="4.5" stroke-linejoin="round"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+        <p>Cho thuê xe tự lái và xe du lịch có tài xế ở Ea Drăng, Đắk Lắk.</p>
+      </div>
+      <div><h3>Dịch vụ</h3><ul><li><a href="xe.html">Thuê xe tự lái</a></li><li><a href="co-tai-xe.html">Thuê xe có tài xế</a></li><li><a href="dat-xe.html">Đặt xe</a></li></ul></div>
+      <div><h3>Thông tin</h3><ul><li><a href="bang-gia.html">Bảng giá</a></li><li><a href="bang-gia.html#giay-to">Giấy tờ cần có</a></li><li><a href="lien-he.html">Liên hệ</a></li></ul></div>
+      <address>
+        <a class="s-footer__goi num" href="tel:0589888579">0589 888 579</a>
+        217 Trần Quốc Toản, Ea Drăng, Đắk Lắk<br>
+        8:00 đến 18:30 mỗi ngày<br>
+        <a href="mailto:palwebagency@gmail.com">palwebagency@gmail.com</a><br>
+        <a href="https://www.facebook.com/palwebagency" target="_blank" rel="noopener">Facebook</a>
+      </address>
+    </div>
+    <div class="s-footer__bottom">
+      <p>© <span class="js-year">2026</span> <a href="https://palwebagency.com" target="_blank" rel="noopener">PAL Web Agency</a></p>
+      <p>Hotline: <a href="tel:0397800195">039 780 0195</a> - <a href="tel:0397111570">039 711 1570</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- shared/callbar -->
+<div class="s-callbar">
+  <a href="tel:0589888579">Gọi</a>
+  <a href="https://zalo.me/0589888579" target="_blank" rel="noopener">Zalo</a>
+  <a href="dat-xe.html">Đặt xe</a>
+</div>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/xe.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
