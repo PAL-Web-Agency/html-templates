@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Đặt lịch rửa xe, bảo dưỡng ô tô online | PAL Auto</title>
+  <meta name="description" content="Chọn cỡ xe, dịch vụ, ngày giờ còn trống. Biết trước tổng tiền và giờ lấy xe, không cần đặt cọc.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Đặt lịch rửa xe, bảo dưỡng ô tô online | PAL Auto">
+  <meta property="og:description" content="Chọn cỡ xe, dịch vụ, ngày giờ còn trống. Biết trước tổng tiền và giờ lấy xe, không cần đặt cọc.">
+  <meta property="og:image" content="assets/seo/og-image.webp">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="theme-color" content="#1A3ADC">
+  <link rel="icon" type="image/svg+xml" href="assets/seo/favicon.svg">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr-only sr-only-focusable" href="#main">Bỏ qua đến nội dung chính</a>
+<!-- shared/header -->
+<header class="s-header">
+  <div class="wrap s-header__bar">
+    <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#8fdcff"/><path d="M11 24V8h6.2c3.4 0 5.6 2 5.6 5s-2.2 5-5.6 5H11" fill="none" stroke="#0B1440" stroke-width="3.2" stroke-linejoin="round"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+    <nav class="s-header__nav" id="header-nav" aria-label="Menu chính">
+      <ul>
+        <li class="d-lg-none"><a href="index.html">Trang chủ</a></li>
+        <li><a href="dich-vu.html">Dịch vụ</a></li>
+        <li><a href="bang-gia.html">Bảng giá</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+        <li class="d-lg-none"><a href="dat-lich.html" class="is-active" aria-current="page">Đặt lịch</a></li>
+      </ul>
+    </nav>
+    <div class="s-header__act"><a href="tel:0589888579">0589 888 579</a><a class="btn-main" href="dat-lich.html">Đặt lịch</a></div>
+    <button class="s-header__toggle d-lg-none" type="button" aria-controls="header-nav" aria-expanded="false" aria-label="Mở menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- 01-top -->
+<section class="s-top s-top--slim">
+  <div class="wrap">
+    <h1>Đặt lịch</h1>
+    <p>Chỉ hiện những giờ gara làm kịp. Không cần đặt cọc.</p>
+  </div>
+  <div class="s-top__foam" aria-hidden="true"></div>
+</section>
+
+<!-- 02-book -->
+<section class="s-book">
+  <div class="wrap s-book__in">
+    <form class="s-book__form" novalidate>
+      <fieldset>
+        <legend>Xe của bạn</legend>
+        <div class="s-price__sizes js-sizes" role="group" aria-label="Chọn cỡ xe"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Cần làm gì?</legend>
+        <div class="s-price__chips js-chips"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Ngày mang xe tới</legend>
+        <div class="s-book__days"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Giờ tới</legend>
+        <div class="s-book__slots" aria-live="polite"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Liên hệ</legend>
+        <div class="s-book__two">
+          <div class="f-field"><label for="b-ten">Tên của bạn</label><input id="b-ten" name="name" autocomplete="name" required></div>
+          <div class="f-field"><label for="b-sdt">Số điện thoại</label><input id="b-sdt" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="f-field"><label for="b-bien">Biển số (không bắt buộc)</label><input id="b-bien" name="plate" autocomplete="off" autocapitalize="characters" maxlength="12"></div>
+        <div class="f-field"><label for="b-ghi">Dặn thêm (không bắt buộc)</label><textarea id="b-ghi" name="note" rows="2"></textarea></div>
+      </fieldset>
+      <button class="btn-main s-book__send" type="submit">Đặt lịch</button>
+      <p class="f-msg" role="alert"></p>
+    </form>
+    <aside class="ticket" aria-label="Tóm tắt lịch hẹn">
+      <div class="ticket__car"></div>
+      <p class="ticket__plate num"></p>
+      <h2 class="ticket__when"></h2>
+      <ol class="ticket__plan"></ol>
+      <ul class="ticket__list"></ul>
+      <p class="ticket__sum"><span>Tổng</span><b class="num"></b></p>
+    </aside>
+  </div>
+</section>
+
+<!-- 03-done -->
+<section class="s-done" hidden>
+  <div class="wrap s-done__in">
+    <div>
+      <h1 tabindex="-1">Đã đặt lịch</h1>
+      <p>Gara sẽ gọi lại để xác nhận. Cần đổi giờ, gọi <a href="tel:0589888579">0589 888 579</a>.</p>
+      <p class="acts"><a class="btn-line" href="index.html">Về trang chủ</a></p>
+    </div>
+    <div class="s-done__ticket"></div>
+  </div>
+</section>
+</main>
+
+<!-- shared/footer -->
+<footer class="s-footer">
+  <div class="s-footer__foam" aria-hidden="true"></div>
+  <div class="wrap">
+    <a class="s-footer__phone" href="tel:0589888579">0589 888 579</a>
+    <div class="s-footer__top">
+      <div>
+        <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#8fdcff"/><path d="M11 24V8h6.2c3.4 0 5.6 2 5.6 5s-2.2 5-5.6 5H11" fill="none" stroke="#0B1440" stroke-width="3.2" stroke-linejoin="round"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+        <p>Rửa xe, chăm sóc sơn và bảo dưỡng ô tô ở Ea Drăng, Đắk Lắk.</p>
+      </div>
+      <ul>
+        <li><a href="dich-vu.html#rua">Rửa và dọn xe</a></li>
+        <li><a href="dich-vu.html#son">Chăm sóc sơn, nội thất</a></li>
+        <li><a href="dich-vu.html#gara">Bảo dưỡng, sửa chữa</a></li>
+        <li><a href="bang-gia.html">Bảng giá</a></li>
+      </ul>
+      <address>
+        217 Trần Quốc Toản, Ea Drăng, Đắk Lắk<br>
+        Mở cửa 8:00 đến 18:30 mỗi ngày<br>
+        <a href="mailto:palwebagency@gmail.com">palwebagency@gmail.com</a><br>
+        <a href="https://www.facebook.com/palwebagency" target="_blank" rel="noopener">Facebook</a>
+      </address>
+    </div>
+    <div class="s-footer__bottom">
+      <p>© <span class="js-year">2026</span> <a href="https://palwebagency.com" target="_blank" rel="noopener">PAL Web Agency</a></p>
+      <p>Hotline: <a href="tel:0397800195">039 780 0195</a> - <a href="tel:0397111570">039 711 1570</a></p>
+    </div>
+  </div>
+</footer>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/gia.js"></script>
+  <script src="assets/js/lich.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
