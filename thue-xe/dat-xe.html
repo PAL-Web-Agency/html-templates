@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Đặt xe tự lái, xe có tài xế online | PAL Rent</title>
+  <meta name="description" content="Chọn xe, nơi đến và ngày còn trống. Biết trước tổng tiền thuê và tiền xăng dự kiến.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Đặt xe tự lái, xe có tài xế online | PAL Rent">
+  <meta property="og:description" content="Chọn xe, nơi đến và ngày còn trống. Biết trước tổng tiền thuê và tiền xăng dự kiến.">
+  <meta property="og:image" content="assets/seo/og-image.webp">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="theme-color" content="#bfe6ee">
+  <link rel="icon" type="image/svg+xml" href="assets/seo/favicon.svg">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr-only sr-only-focusable" href="#main">Bỏ qua đến nội dung chính</a>
+<!-- shared/header -->
+<header class="s-header">
+  <div class="wrap s-header__bar">
+    <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 36 44" aria-hidden="true"><path d="M2 42V18a16 16 0 0 1 32 0v24Z" fill="#fff"/><path d="M2 20v-2a16 16 0 0 1 32 0v2Z" fill="#d92b1c"/><path d="M14 39V24h4.6c2.8 0 4.6 1.6 4.6 4.1s-1.8 4.1-4.6 4.100H14" fill="none" stroke="#1b1524" stroke-width="3.2"/><path d="M2 42V18a16 16 0 0 1 32 0v24Z" fill="none" stroke="#1b1524" stroke-width="2"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+    <nav class="s-header__nav" id="header-nav" aria-label="Menu chính">
+      <ul>
+        <li class="d-lg-none"><a href="index.html">Trang chủ</a></li>
+        <li><a href="xe.html">Các loại xe</a></li>
+        <li><a href="hanh-trinh.html">Hành trình</a></li>
+        <li><a href="thu-tuc.html">Thủ tục, phí</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+        <li class="d-lg-none"><a href="dat-xe.html" class="is-active" aria-current="page">Đặt xe</a></li>
+      </ul>
+    </nav>
+    <div class="s-header__act"><a href="tel:0589888579">0589 888 579</a><a class="btn-main" href="dat-xe.html">Đặt xe</a></div>
+    <button class="s-header__toggle d-lg-none" type="button" aria-controls="header-nav" aria-expanded="false" aria-label="Mở menu"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- 01-dat -->
+<section class="s-dat">
+  <div class="wrap">
+    <h1>Đặt xe</h1>
+    <div class="s-dat__in">
+      <form class="s-dat__form" novalidate>
+        <fieldset><legend>Xe nào?</legend><div class="pick pick--xe js-xe"></div></fieldset>
+        <fieldset class="lich"><legend>Nhận và trả ngày nào?</legend>
+          <div class="lich__dau"><button class="lich__lui" type="button" aria-label="Tháng trước">‹</button><button class="lich__toi" type="button" aria-label="Tháng sau">›</button></div>
+          <div class="lich__hai"></div>
+          <p class="lich__ghi" aria-live="polite"><span></span><small>Ngày gạch chéo là xe đã có người giữ.</small></p>
+        </fieldset>
+        <fieldset><legend>Đi đâu?</legend><div class="pick pick--den js-den"></div></fieldset>
+        <fieldset><legend>Ai cầm lái?</legend><div class="pick js-tai"></div></fieldset>
+        <fieldset><legend>Liên hệ</legend>
+          <div class="s-dat__two">
+            <div class="f-field"><label for="d-ten">Tên của bạn</label><input id="d-ten" name="name" autocomplete="name" required></div>
+            <div class="f-field"><label for="d-sdt">Số điện thoại</label><input id="d-sdt" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="f-field custom-control custom-checkbox"><input class="custom-control-input" id="d-giao" type="checkbox"><label class="custom-control-label" for="d-giao">Giao và nhận xe tận nhà, thêm 100.000đ</label></div>
+          <div class="f-field"><label for="d-ghi">Dặn thêm (không bắt buộc)</label><textarea id="d-ghi" name="note" rows="2"></textarea></div>
+        </fieldset>
+        <button class="btn-main" type="submit">Gửi yêu cầu đặt xe</button>
+        <p class="f-msg" role="alert"></p>
+      </form>
+      <aside class="s-dat__moc" aria-label="Tóm tắt chuyến đi"><div class="s-dat__xe"></div><div class="js-moc" aria-live="polite"></div><p class="s-dat__ngay text-center"></p></aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- shared/footer -->
+<footer class="s-footer">
+  <div class="wrap">
+    <div class="s-footer__road" data-ve="mpv"><a class="s-footer__phone num" href="tel:0589888579">0589 888 579</a></div>
+    <div class="s-footer__top">
+      <div>
+        <a class="logo" href="index.html" aria-label="PAL Web Agency, về trang chủ">
+        <svg class="logo__mark" viewBox="0 0 36 44" aria-hidden="true"><path d="M2 42V18a16 16 0 0 1 32 0v24Z" fill="#fff"/><path d="M2 20v-2a16 16 0 0 1 32 0v2Z" fill="#d92b1c"/><path d="M14 39V24h4.6c2.8 0 4.6 1.6 4.6 4.1s-1.8 4.1-4.6 4.100H14" fill="none" stroke="#1b1524" stroke-width="3.2"/><path d="M2 42V18a16 16 0 0 1 32 0v24Z" fill="none" stroke="#1b1524" stroke-width="2"/></svg>
+        <span><span class="logo__name">PAL</span><span class="logo__sub">Web Agency</span></span>
+      </a>
+        <p>Cho thuê xe tự lái và xe du lịch có tài xế ở Ea Drăng, Đắk Lắk.</p>
+      </div>
+      <ul>
+        <li><a href="xe.html">Các loại xe</a></li>
+        <li><a href="hanh-trinh.html">Hành trình gợi ý</a></li>
+        <li><a href="thu-tuc.html">Thủ tục, phí</a></li>
+        <li><a href="dat-xe.html">Đặt xe</a></li>
+      </ul>
+      <address>
+        217 Trần Quốc Toản, Ea Drăng, Đắk Lắk<br>
+        Mở cửa 8:00 đến 18:30 mỗi ngày<br>
+        <a href="mailto:palwebagency@gmail.com">palwebagency@gmail.com</a><br>
+        <a href="https://www.facebook.com/palwebagency" target="_blank" rel="noopener">Facebook</a>
+      </address>
+    </div>
+    <div class="s-footer__bottom">
+      <p>© <span class="js-year">2026</span> <a href="https://palwebagency.com" target="_blank" rel="noopener">PAL Web Agency</a></p>
+      <p>Hotline: <a href="tel:0397800195">039 780 0195</a> - <a href="tel:0397111570">039 711 1570</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- shared/callbar -->
+<div class="s-callbar">
+  <a href="tel:0589888579">Gọi</a>
+  <a href="https://zalo.me/0589888579" target="_blank" rel="noopener">Zalo</a>
+  <a href="dat-xe.html">Đặt xe</a>
+</div>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/xe.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
